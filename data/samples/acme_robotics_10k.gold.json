@@ -1,0 +1,20 @@
+{
+  "document": "acme_robotics_10k.txt",
+  "kpis": {
+    "revenue": "$1,250.4 million",
+    "net_income": "$142.0 million",
+    "operating_income": "$178.6 million",
+    "operating_margin": "14.3%",
+    "gross_margin": "41.2%",
+    "eps_diluted": "$2.13",
+    "cash": "$410.7 million",
+    "total_assets": "$2,884.1 million"
+  },
+  "expected_risk_keywords": [
+    "competition",
+    "customer",
+    "supply chain",
+    "cybersecurity",
+    "regulation"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "summary": "ACME Robotics reported fiscal 2024 total revenue of $1,250.4 million, up 18% year over year, with net income of $142.0 million and diluted EPS of $2.13. Margins expanded, with gross margin of 41.2% and operating margin of 14.3%. Key risks include customer concentration, supply chain dependence, competition, cybersecurity, and evolving AI/data-privacy regulation.",
+  "findings": [
+    {
+      "key": "revenue", "kind": "kpi", "found": true,
+      "value": "$1,250.4 million", "unit": "USD", "period": "FY2024",
+      "quote": "Total revenue for fiscal 2024 was $1,250.4 million"
+    },
+    {
+      "key": "net_income", "kind": "kpi", "found": true,
+      "value": "$142.0 million", "unit": "USD", "period": "FY2024",
+      "quote": "Net income was $142.0 million"
+    },
+    {
+      "key": "operating_income", "kind": "kpi", "found": true,
+      "value": "$178.6 million", "unit": "USD", "period": "FY2024",
+      "quote": "Operating income was $178.6 million"
+    },
+    {
+      "key": "operating_margin", "kind": "kpi", "found": true,
+      "value": "14.3%", "unit": "percent", "period": "FY2024",
+      "quote": "operating margin was 14.3%"
+    },
+    {
+      "key": "gross_margin", "kind": "kpi", "found": true,
+      "value": "41.2%", "unit": "percent", "period": "FY2024",
+      "quote": "representing a gross margin of 41.2%"
+    },
+    {
+      "key": "eps_diluted", "kind": "kpi", "found": true,
+      "value": "$2.13", "unit": "USD/share", "period": "FY2024",
+      "quote": "Diluted earnings per share were $2.13"
+    },
+    {
+      "key": "cash", "kind": "kpi", "found": true,
+      "value": "$410.7 million", "unit": "USD", "period": "FY2024",
+      "quote": "cash and cash equivalents were $410.7 million"
+    },
+    {
+      "key": "total_assets", "kind": "kpi", "found": true,
+      "value": "$2,884.1 million", "unit": "USD", "period": "FY2024",
+      "quote": "were $2,884.1 million"
+    },
+    {
+      "key": "risk_1", "kind": "risk", "found": true,
+      "title": "Customer concentration", "severity": "high",
+      "quote": "A substantial portion of our revenue is concentrated among a small number of"
+    },
+    {
+      "key": "risk_2", "kind": "risk", "found": true,
+      "title": "Supply chain dependence", "severity": "high",
+      "quote": "supply chain disruption could materially delay product shipments and increase costs"
+    },
+    {
+      "key": "risk_3", "kind": "risk", "found": true,
+      "title": "Intense competition", "severity": "medium",
+      "quote": "We face intense competition from larger, better-capitalized competitors"
+    },
+    {
+      "key": "risk_4", "kind": "risk", "found": true,
+      "title": "Cybersecurity", "severity": "medium",
+      "quote": "operations and products are subject to cybersecurity risks"
+    },
+    {
+      "key": "risk_5", "kind": "risk", "found": true,
+      "title": "AI and data-privacy regulation", "severity": "medium",
+      "quote": "regulation of artificial intelligence and data privacy across multiple jurisdictions"
+    }
+  ]
+}

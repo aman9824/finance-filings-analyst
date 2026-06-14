@@ -1,0 +1,14 @@
+.venv/
+.git/
+.github/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.egg-info/
+tests/
+out/
+*.md
+!README.md
+!CHANGELOG.md
+.env
