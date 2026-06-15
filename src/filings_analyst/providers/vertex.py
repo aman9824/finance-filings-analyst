@@ -81,7 +81,8 @@ class VertexProvider(LLMProvider):
             for block in resp.content:
                 if isinstance(block, ToolUseBlock) and block.name == "record_findings":
                     log.info("vertex.extract", document=request.document_name, model=self.model)
-                    return block.input
+                    findings: dict[str, object] = block.input
+                    return findings
             raise ValueError("Vertex response did not contain a record_findings tool call")
 
         return _do()
